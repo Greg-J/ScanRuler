@@ -47,7 +47,7 @@ Run the check for what you changed, once. Command notes: `docs/verify.md`.
 - No cloud service credentials or paid API keys are used here.
 
 ## Traps
-The ones that bite any task here. The rest, by area: docs/traps.md.
+The ones that bite any task here. The rest, by area: docs/lessons.md.
 - `CLAUDE.md` and `.gk-docs/` exist only on the automation branch; never let them enter an upstream PR.
 - Clean worktrees for upstream PRs or benchmarks must live outside the repo with real local dependency copies, never `node_modules` symlinks.
 - Private browser test runners must own ephemeral servers and browser profiles and close them on exit.
@@ -59,7 +59,7 @@ The ones that bite any task here. The rest, by area: docs/traps.md.
 | Topic | File |
 |---|---|
 | Greg's dated decisions and moved handoff/loop history | `docs/decisions.md` |
-| Traps, by area (upstream PRs and clean worktrees, browser tests and scan fixtures, Greenskeeper and session state) | `docs/traps.md` |
+| Traps, by area (upstream PRs and clean worktrees, browser tests and scan fixtures, Greenskeeper and session state) | `docs/lessons.md` |
 | Verification commands and runner notes | `docs/verify.md` |
 | Upstream contributor instructions | `CONTRIBUTING.md` |
 | Automation docs index | `.gk-docs/README.md` |

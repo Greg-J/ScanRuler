@@ -1,4 +1,4 @@
-# Traps
+# Lessons
 
 Gotchas moved from `CLAUDE.md`, grouped by the area they bite.
 
